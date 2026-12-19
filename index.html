@@ -345,9 +345,9 @@ function render(list){
   <a class="wa" href="${wa(s.phone)}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ${esc(s.teacher)}"><i class="fa-brands fa-whatsapp"></i></a></div>`;
   const w=c.querySelector('.wa');if(!s.phone)w.remove();else w.onclick=e=>e.stopPropagation();
   c.querySelector('.fav').onclick=e=>{e.stopPropagation();toggleFav(s.id)};
-  c.querySelector('.open').onclick=e=>{e.stopPropagation(); if(s.pdf) window.open(s.pdf,'_blank','noopener'); else openModal(s.id)};
-  c.onclick=()=>openModal(s.id);
-  c.onkeydown=e=>{if(e.key==='Enter')openModal(s.id)};
+  c.querySelector('.open').onclick=e=>{e.stopPropagation(); if(s.pdf) window.open(s.pdf,'_blank','noopener');};
+  c.onclick=()=>{ if(s.pdf) window.open(s.pdf,'_blank','noopener'); };
+  c.onkeydown=e=>{if(e.key==='Enter' && s.pdf) window.open(s.pdf,'_blank','noopener');};
   c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateX(${-y*10}deg) rotateY(${x*10}deg) translateY(-6px)`;c.style.setProperty('--mx',(x+.5)*100+'%');c.style.setProperty('--my',(y+.5)*100+'%')};
   c.onmouseleave=()=>c.style.transform='';
   g.appendChild(c);
@@ -412,7 +412,7 @@ theme(saved||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'))
 $('theme').onclick=()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark');
 addEventListener('scroll',()=>$('up').style.display=scrollY>500?'block':'none');
 $('up').onclick=()=>scrollTo({top:0,behavior:'smooth'});
-drawFilters();filter();stats();if(location.hash)openModal(location.hash.slice(1));
+drawFilters();filter();stats();
 </script>
 </body>
 </html>
