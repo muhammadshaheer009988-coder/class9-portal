@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comprehensive School | Class 9th Digital Academic Portal</title>
+<meta name="description" content="Class 9th solved notes, numericals, exercises and teacher WhatsApp support - Comprehensive School, Rahim Yar Khan.">
+<meta name="theme-color" content="#0b1220">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📘</text></svg>">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=Noto+Nastaliq+Urdu:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef2f9;--card:#fff;--ink:#0f172a;--mute:#64748b;--line:#e2e8f0;--soft:#f1f5f9;--brand:#2563eb;--brand2:#7c3aed;--ok:#10b981;--sh:0 14px 30px -12px rgba(15,23,42,.18)}
+[data-theme=dark]{--bg:#070b14;--card:#111a2e;--ink:#e8eefc;--mute:#94a3b8;--line:#22304d;--soft:#0c1424;--sh:0 14px 30px -12px rgba(0,0,0,.7)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans',system-ui,sans-serif;background:var(--bg);color:var(--ink);min-height:100vh;display:flex;flex-direction:column;transition:background .3s}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0}
+.urdu{font-family:'Noto Nastaliq Urdu',serif;line-height:2.1;direction:rtl;text-align:right}
+.wrap{max-width:1180px;margin:auto;padding:0 18px;width:100%}
+nav{position:sticky;top:0;z-index:30;background:rgba(11,18,32,.92);backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid #1e293b}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:10px}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#3b82f6,#7c3aed);box-shadow:0 8px 20px rgba(59,130,246,.4);transform:rotate(-6deg)}
+.brand b{display:block;font-size:16px;font-weight:800}.brand small{color:#94a3b8;font-size:11px}
+.nbtn{background:rgba(255,255,255,.1);color:#fff;width:40px;height:40px;border-radius:12px}
+.nbtn:hover{background:var(--brand)}
+header.hero{background:radial-gradient(circle at 20% 0,#1e3a8a 0,transparent 50%),radial-gradient(circle at 85% 100%,#065f46 0,transparent 45%),#070b14;color:#fff;padding:60px 0 50px;text-align:center;position:relative;overflow:hidden;perspective:900px}
+.pill{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:600;padding:7px 16px;border-radius:99px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);margin-bottom:18px}
+h1{font-size:clamp(28px,5vw,50px);font-weight:800;line-height:1.15;margin-bottom:14px}
+h1 span{background:linear-gradient(90deg,#60a5fa,#67e8f9,#34d399);-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:#cbd5e1;max-width:620px;margin:0 auto 26px;font-size:15px;line-height:1.7}
+.search{position:relative;max-width:640px;margin:0 auto 18px}
+.search input{width:100%;padding:16px 46px;border-radius:18px;border:0;background:#fff;color:#0f172a;font-size:15px;box-shadow:0 20px 40px rgba(0,0,0,.4);outline:none}
+.search input:focus{box-shadow:0 0 0 4px rgba(59,130,246,.45)}
+.search i.s{position:absolute;left:18px;top:19px;color:#94a3b8}
+.search button{position:absolute;right:12px;top:10px;width:34px;height:34px;border-radius:50%;background:none;color:#64748b;display:none}
+.filters{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.fb{padding:9px 18px;border-radius:99px;font-size:13px;font-weight:600;background:rgba(15,23,42,.8);border:1px solid #334155;color:#e2e8f0;transition:.2s}
+.fb:hover{border-color:#60a5fa}
+.fb.on{background:linear-gradient(135deg,#2563eb,#1d4ed8);border-color:#60a5fa;box-shadow:0 6px 18px rgba(37,99,235,.45)}
+main{padding:40px 18px 20px;flex:1}
+.bar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:26px}
+.bar h2{font-size:24px;font-weight:800}
+#count{font-size:12px;font-weight:700;background:var(--card);border:1px solid var(--line);padding:8px 14px;border-radius:12px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:26px;perspective:1200px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--sh);transform-style:preserve-3d;transition:transform .2s ease-out,box-shadow .25s;cursor:pointer;animation:up .5s both;position:relative}
+@keyframes up{from{opacity:0;transform:translateY(24px)}}
+.card:hover{box-shadow:0 30px 45px -15px rgba(37,99,235,.35)}
+.top{height:9px}
+.in{padding:24px;transform:translateZ(26px)}
+.ic{width:60px;height:60px;border-radius:18px;display:grid;place-items:center;color:#fff;font-size:26px;margin-bottom:16px;box-shadow:0 12px 22px -6px rgba(0,0,0,.4)}
+.card h3{font-size:21px;font-weight:800;margin-bottom:10px}
+.t{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:700;background:var(--soft);padding:8px 13px;border-radius:12px}
+.t i{color:var(--brand)}
+.acts{display:flex;gap:10px;padding:0 24px 24px;transform:translateZ(26px)}
+.open{flex:1;padding:12px;border-radius:13px;background:var(--ink);color:var(--bg);font-weight:700;font-size:14px;transition:.2s}
+.open:hover{background:var(--brand);color:#fff}
+.wa{width:46px;border-radius:13px;background:#10b98120;color:#10b981;display:grid;place-items:center;font-size:20px;border:1px solid #10b98150;transition:.2s;text-decoration:none}
+.wa:hover{background:#10b981;color:#fff}
+.empty{grid-column:1/-1;text-align:center;padding:60px 20px;background:var(--card);border:1px dashed var(--line);border-radius:24px;color:var(--mute)}
+.empty i{font-size:40px;margin-bottom:10px}
+#modal{position:fixed;inset:0;z-index:50;background:rgba(2,6,23,.8);backdrop-filter:blur(8px);display:none;align-items:center;justify-content:center;padding:14px}
+#modal.show{display:flex}
+.mb{background:var(--card);width:100%;max-width:960px;max-height:92vh;border-radius:26px;display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);animation:pop .3s cubic-bezier(.2,1.2,.4,1)}
+@keyframes pop{from{opacity:0;transform:scale(.9) rotateX(12deg)}}
+.mh{padding:22px 26px;color:#fff;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
+.mh h3{font-size:26px;font-weight:800}.mh p{opacity:.9;font-size:14px;margin-top:4px}
+.mh .r{display:flex;gap:10px;flex-wrap:wrap}
+.mh a,.mh button{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:12px;font-weight:700;font-size:13px;color:#fff;background:rgba(255,255,255,.18);text-decoration:none}
+.mh a.wa-btn{background:#10b981}.mh a.pdf-btn{background:#ef4444}.mh button:hover{background:#e11d48}
+.tabs{display:flex;gap:8px;padding:12px 22px;background:var(--soft);border-bottom:1px solid var(--line);overflow-x:auto}
+.tab{white-space:nowrap;padding:9px 16px;border-radius:12px;font-weight:700;font-size:13px;background:var(--card);border:1px solid var(--line);display:flex;gap:8px;align-items:center}
+.tab.on{background:var(--ink);color:var(--bg)}
+.body{padding:22px;overflow-y:auto;display:grid;gap:16px;background:var(--soft)}
+.it{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;transition:.2s}
+.it:hover{border-color:var(--brand);transform:translateY(-2px)}
+.ih{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.ih h4{font-size:16px;font-weight:800;flex:1;min-width:200px}
+.pdf{display:inline-flex;gap:8px;align-items:center;padding:9px 14px;border-radius:11px;background:var(--brand);color:#fff;font-size:12px;font-weight:700;text-decoration:none}
+.pdf.off{background:var(--mute);opacity:.85}
+.d{font-size:14px;color:var(--mute);margin-top:12px;line-height:1.7}
+.k{margin-top:12px;background:var(--soft);border:1px solid var(--line);border-radius:13px;padding:13px;font-size:13px;position:relative;line-height:1.7}
+.k b{color:var(--brand);display:block;margin-bottom:4px}
+.cp{position:absolute;top:10px;right:10px;background:var(--card);border:1px solid var(--line);width:30px;height:30px;border-radius:9px}
+[dir=rtl] .cp,.urdu .cp{right:auto;left:10px}
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,30px);background:#0f172a;color:#fff;padding:12px 20px;border-radius:14px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:99;border:1px solid #334155}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#up{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;background:var(--brand);color:#fff;display:none;box-shadow:0 10px 20px rgba(37,99,235,.5)}
+footer{background:radial-gradient(circle at 15% 0,#1e3a8a55,transparent 45%),radial-gradient(circle at 85% 100%,#06503955,transparent 45%),#070b14;color:#94a3b8;margin-top:40px;font-size:13px;line-height:1.8;border-top:1px solid #1e293b}
+footer .fw{max-width:1180px;margin:auto;padding:44px 18px 22px;display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:30px}
+footer h4{color:#fff;font-size:14px;font-weight:800;margin-bottom:12px;letter-spacing:.04em}
+footer a{color:#94a3b8;text-decoration:none;display:block;padding:3px 0;transition:.2s}
+footer a:hover{color:#60a5fa;transform:translateX(4px)}
+footer b{color:#fff}
+.fl{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.fl .logo{width:44px;height:44px;color:#fff}
+.made{border-top:1px solid #1e293b;padding:20px 18px;text-align:center;font-size:14px}
+.made .nm{display:inline-block;font-weight:800;font-size:17px;background:linear-gradient(90deg,#60a5fa,#a78bfa,#34d399,#60a5fa);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 4s linear infinite}
+@keyframes shine{to{background-position:200% center}}
+.made .hr{color:#f43f5e;animation:beat 1.2s infinite;display:inline-block}
+@keyframes beat{50%{transform:scale(1.3)}}
+.made small{display:block;color:#64748b;margin-top:6px;font-size:12px}
+.made .credit{display:block;color:#64748b;font-size:11px;margin-top:4px;letter-spacing:.03em}
+@media(max-width:700px){footer .fw{grid-template-columns:1fr;text-align:center}.fl{justify-content:center}}
+.scene{width:110px;height:110px;margin:0 auto 24px;perspective:600px}
+.cube3d{width:100%;height:100%;position:relative;transform-style:preserve-3d}
+.face{position:absolute;inset:0;display:grid;place-items:center;font-size:38px;color:#fff;border:2px solid rgba(255,255,255,.35);border-radius:14px;background:linear-gradient(135deg,rgba(37,99,235,.55),rgba(124,58,237,.55));box-shadow:inset 0 0 30px rgba(255,255,255,.12)}
+.face:nth-child(1){transform:translateZ(55px)}.face:nth-child(2){transform:rotateY(90deg) translateZ(55px)}.face:nth-child(3){transform:rotateY(180deg) translateZ(55px)}.face:nth-child(4){transform:rotateY(-90deg) translateZ(55px)}.face:nth-child(5){transform:rotateX(90deg) translateZ(55px)}.face:nth-child(6){transform:rotateX(-90deg) translateZ(55px)}
+.stats{display:flex;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:28px}
+.st{min-width:110px;padding:12px 18px;border-radius:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.15);transform:perspective(500px) rotateX(10deg);box-shadow:0 14px 24px rgba(0,0,0,.35)}
+.st b{display:block;font-size:26px;font-weight:800}.st small{color:#94a3b8;font-size:11px}
+.card::after{content:'';position:absolute;inset:0;border-radius:24px;pointer-events:none;background:radial-gradient(circle at var(--mx,50%) var(--my,0),rgba(255,255,255,.3),transparent 45%);opacity:0;transition:opacity .25s}
+.card:hover::after{opacity:1}
+.fav{position:absolute;top:22px;right:20px;width:38px;height:38px;border-radius:12px;background:var(--soft);color:var(--mute);font-size:16px;z-index:3;transform:translateZ(40px)}
+.fav.on{color:#f43f5e}
+.pb{height:6px;border-radius:9px;background:var(--line);overflow:hidden;margin-top:14px}
+.pb i{display:block;height:100%;background:linear-gradient(90deg,#10b981,#06b6d4);transition:width .4s}
+.it.done{border-color:var(--ok)}
+.dn{background:var(--soft);border:1px solid var(--line);padding:9px 14px;border-radius:11px;font-size:12px;font-weight:700}
+.it.done .dn{background:var(--ok);color:#fff;border-color:var(--ok)}
+.mprog{padding:10px 22px;background:var(--soft);font-size:12px;font-weight:700;color:var(--mute);border-bottom:1px solid var(--line)}
+#sp{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,#3b82f6,#a78bfa,#34d399);z-index:99;transition:width .1s}
+.mtool{display:flex;gap:8px;padding:10px 22px;background:var(--soft);border-bottom:1px solid var(--line)}
+.mtool input{flex:1;min-width:0;padding:10px 14px;border-radius:12px;border:1px solid var(--line);background:var(--card);outline:none}
+.mtool input:focus{border-color:var(--brand)}
+.mtool button{padding:0 14px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-weight:800}
+.mtool button:hover{background:var(--brand);color:#fff}
+.it{zoom:var(--z,1)}
+#pomo{position:fixed;left:18px;bottom:18px;z-index:40;display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+#pb{width:50px;height:50px;border-radius:16px;background:linear-gradient(135deg,#7c3aed,#2563eb);color:#fff;font-size:20px;box-shadow:0 12px 24px rgba(37,99,235,.5);transform:rotate(-6deg);transition:.2s}
+#pb:hover{transform:rotate(0) scale(1.08)}
+#pp{display:none;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 18px;box-shadow:var(--sh);text-align:center;min-width:190px;animation:pop .3s}
+#pp.show{display:block}
+#pp small{color:var(--mute);font-weight:800;letter-spacing:.12em;font-size:11px}
+#pt{display:block;font-size:38px;font-weight:800;margin:4px 0 10px;font-variant-numeric:tabular-nums}
+.pr{display:flex;gap:6px;justify-content:center}
+.pr button{padding:8px 12px;border-radius:10px;background:var(--soft);border:1px solid var(--line);font-size:12px;font-weight:700}
+.pr button:first-child{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media print{
+ :root:root{--bg:#fff;--card:#fff;--ink:#000;--mute:#333;--line:#bbb;--soft:#fff}
+ body>*:not(#modal){display:none!important}
+ #modal{position:static;display:block!important;background:none;padding:0;backdrop-filter:none}
+ .mb{max-height:none;border:0;box-shadow:none;border-radius:0;animation:none}
+ .mh{background:none!important;color:#000!important;padding:0 0 10px}
+ .mh .r,.tabs,.mprog,.mtool,.pdf,.dn,.cp{display:none!important}
+ .body{overflow:visible;padding:0;background:#fff}
+ .it{zoom:1;box-shadow:none;break-inside:avoid}
+}
+@media(max-width:560px){.brand small{display:none}.mh h3{font-size:21px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="sp"></div>
+<nav><div class="wrap">
+ <div class="brand"><div class="logo"><i class="fa-solid fa-book-open-reader"></i></div><div><b>Comprehensive School</b><small>Rahim Yar Khan • Class 9th Academic Hub</small></div></div>
+ <div style="display:flex;gap:8px">
+  <button class="nbtn" id="theme" aria-label="Toggle dark mode"><i class="fa-solid fa-moon"></i></button>
+  <button class="nbtn" style="width:auto;padding:0 16px;background:#2563eb;font-weight:700;font-size:13px" onclick="document.getElementById('subjects').scrollIntoView()">Subjects</button>
+ </div>
+</div></nav>
+
+<header class="hero">
+ <div class="wrap" style="position:relative;z-index:2;max-width:860px">
+  <div class="scene"><div class="cube3d" id="cube"><div class="face"><i class="fa-solid fa-atom"></i></div><div class="face"><i class="fa-solid fa-flask"></i></div><div class="face"><i class="fa-solid fa-square-root-variable"></i></div><div class="face"><i class="fa-solid fa-laptop-code"></i></div><div class="face"><i class="fa-solid fa-book"></i></div><div class="face"><i class="fa-solid fa-pen-nib"></i></div></div></div>
+  <div class="pill"><i class="fa-solid fa-award" style="color:#fbbf24"></i> Prepared According to ALPs • 2026</div>
+  <h1>Class 9th Complete <span>Solved Study Hub</span></h1>
+  <p class="lead">Solved notes, exercises, summaries and direct teacher support on WhatsApp — all in one place.</p>
+  <div class="search">
+   <i class="fa-solid fa-magnifying-glass s"></i>
+   <input id="q" type="search" placeholder="Search teacher or subject (e.g. Akhtar, Physics, Urdu)..." autocomplete="off" aria-label="Search">
+   <button id="x" aria-label="Clear search"><i class="fa-solid fa-circle-xmark"></i></button>
+  </div>
+  <div class="filters" id="filters"></div>
+  <div class="stats" id="stats"></div>
+ </div>
+</header>
+
+<main id="subjects" class="wrap">
+ <div class="bar"><div><h2>Faculty & Subjects</h2></div><span id="count"></span></div>
+ <div id="grid"></div>
+</main>
+
+<div id="modal" role="dialog" aria-modal="true" aria-labelledby="mt"><div class="mb">
+ <div class="mh" id="mh">
+  <div><h3 id="mt"></h3><p id="mp"></p></div>
+  <div class="r"><a id="mpdf" class="pdf-btn" target="_blank" rel="noopener noreferrer" style="display:none"><i class="fa-solid fa-file-pdf"></i> Open PDF</a><a id="mw" class="wa-btn" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a><button id="mpn" aria-label="Print or save as PDF" title="Print / Save as PDF"><i class="fa-solid fa-print"></i></button><button id="ms" aria-label="Share link"><i class="fa-solid fa-share-nodes"></i></button><button id="mc" aria-label="Close"><i class="fa-solid fa-xmark"></i></button></div>
+ </div>
+ <div class="tabs" id="tabs"></div>
+ <div class="mprog" id="mprog"></div>
+ <div class="mtool"><input id="nq" type="search" placeholder="Search in these notes..." aria-label="Search notes"><button id="fm" aria-label="Smaller text">A−</button><button id="fp" aria-label="Bigger text">A+</button></div>
+ <div class="body" id="body"></div>
+</div></div>
+
+<div id="pomo"><div id="pp"><small id="pl">FOCUS</small><b id="pt">60:00</b><div class="pr"><button id="pgo">Start</button><button id="prs">Reset</button><button id="pmode">Break</button></div></div><button id="pb" aria-label="Study timer" title="Study timer"><i class="fa-solid fa-hourglass-half"></i></button></div>
+<div id="toast"></div>
+<button id="up" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<footer>
+ <div class="fw">
+  <div><div class="fl"><div class="logo"><i class="fa-solid fa-book-open-reader"></i></div><b style="font-size:17px">Comprehensive School</b></div>
+   <p>Rahim Yar Khan, Punjab, Pakistan<br>Class 9th Digital Classroom Portal — notes, formulas and exam guides for every subject, prepared according to ALPs.</p></div>
+  <div><h4>QUICK LINKS</h4><a href="#subjects">All Subjects</a><a href="#subjects" onclick="group='fav';drawFilters();filter()">★ My Favorites</a><a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Back to Top</a></div>
+  <div><h4>CONTACT TEACHERS</h4><p>Tap the WhatsApp icon on any subject card to message your teacher directly.</p></div>
+ </div>
+ <div class="made">Designed &amp; Developed with <span class="hr">♥</span> by <span class="nm">Shaheer</span><small>© 2026 Comprehensive School, Rahim Yar Khan • All rights reserved</small><span class="credit">CH.Atif &nbsp;|&nbsp; CH.Ibrahim</span></div>
+</footer>
+
+<script>
+/* ===== PDF SETTINGS =====
+   Sab PDF files ko isi HTML file ke same folder me rakhein.
+*/
+const PHYSICS_PDF = '9th_Physics_Complete_Notes.pdf';
+const CHEMISTRY_PDF = '9th_Chemistry_ALP_Notes_Ch1-6.pdf';
+const MATH_PDF = '9th_Math_Solved_Notes_Complete.pdf';
+const COMPUTER_PDF = '9th_Computer_Complete_Notes.pdf';
+const ENGLISH_PDF = '9th_English_Complete_Notes.pdf';
+const URDU_PDF = '9th_Urdu_Complete_Notes.pdf';
+const ISLAMIYAT_PDF = '9th_Islamiat_Complete_Notes.pdf';
+
+const N=(h,d,n)=>({h,d,n});
+const SUBJECTS=[
+{id:'physics',g:'stem',name:'Physics',teacher:'Sir MB Mola Bakhsh',phone:'+923337242386',col:['#059669','#0d9488'],icon:'fa-atom',pdf:PHYSICS_PDF,tabs:[
+ {t:'Complete Guide (PDF)',i:'fa-file-pdf',items:[
+  N('9th Physics Complete Notes (Ch 1–9)','Chapter-wise notes, numericals, short/long questions and MCQs.',['Open Notes button se poori Physics guide PDF khulegi.','Is PDF me tamam 9 chapters ke notes aur numericals shamil hain.','PDF file isi folder me honi chahiye: 9th_Physics_Complete_Notes.pdf'])
+ ]},
+ {t:'Chapter Notes',i:'fa-book',items:[
+  N('Ch 1: Physical Quantities & Measurement','Units, prefixes and measuring instruments.',['7 SI base units: metre (m), kilogram (kg), second (s), ampere (A), kelvin (K), mole (mol), candela (cd).','Prefixes: kilo 10³, mega 10⁶, milli 10⁻³, micro 10⁻⁶, nano 10⁻⁹.','Vernier Callipers: least count = 1 MSD − 1 VSD (usually 0.1 mm).','Screw gauge: least count = pitch / number of circular scale divisions.','Significant figures: non-zero digits and zeros between them are significant.']),
+  N('Ch 2: Kinematics','Motion, graphs and equations of motion.',['Speed = distance / time (scalar). Velocity = displacement / time (vector).','Acceleration a = (v_f − vᵢ) / t.','Equations: v_f = vᵢ + at | S = vᵢt + ½at² | 2aS = v_f² − vᵢ².','Area under a speed-time graph = distance covered; slope = acceleration.','Free fall: g ≈ 10 m/s² (9.8 m/s²) downward.']),
+  N('Ch 3: Dynamics','Newton’s laws, momentum and friction.',['1st law: a body stays at rest or in uniform motion unless a net force acts (inertia).','2nd law: F = ma; 1 newton = force giving 1 kg an acceleration of 1 m/s².','3rd law: every action has an equal and opposite reaction.','Momentum p = mv; F = Δp / t.','Conservation of momentum: m₁u₁ + m₂u₂ = m₁v₁ + m₂v₂.','Friction f = μR; centripetal force F = mv² / r.']),
+  N('Ch 4: Turning Effect of Forces','Torque, equilibrium and stability.',['Torque τ = F × perpendicular distance (moment arm), unit N·m.','A couple: two equal, opposite, parallel forces with different lines of action.','Equilibrium: ΣF = 0 and Στ = 0 (clockwise = anticlockwise moments).','Stability increases with a low centre of gravity and a wide base.']),
+  N('Ch 5: Work & Energy','Work, energy, power and efficiency.',['Work W = F d cosθ; unit joule (J).','Kinetic energy = ½mv²; potential energy = mgh.','Power P = W / t; unit watt (W). 1 hp = 746 W.','Efficiency = (useful output / total input) × 100.','Energy cannot be created or destroyed, only converted.']),
+  N('Ch 6: Mechanical Properties of Matter','Density, pressure and elasticity.',['Density ρ = m / V (kg/m³). Pressure P = F / A (pascal, Pa).','Pascal’s law: pressure applied to a fluid is transmitted equally in all directions.','Archimedes’ principle: buoyant force = weight of fluid displaced.','Hooke’s law: F = kx (within the elastic limit).','Stress = F / A; strain = change in length / original length; Young’s modulus = stress / strain.']),
+  N('Ch 7: Thermal Properties','Heat, temperature and heat transfer.',['K = °C + 273. Heat Q = mcΔT (c = specific heat capacity).','Latent heat: Q = mL (change of state at constant temperature).','Conduction (solids), convection (fluids), radiation (no medium needed).','Solids, liquids and gases expand on heating; water is anomalous between 0 and 4 °C.']),
+  N('Ch 8: Magnetism','Magnets, fields and electromagnets.',['Like poles repel; unlike poles attract.','Field lines go from N to S outside the magnet, never cross, and are closer where the field is stronger.','Earth behaves like a giant bar magnet.','Electromagnet strength increases with more turns, more current and a soft-iron core.']),
+  N('Ch 9: Nature of Science','Scientific method and thinking.',['Steps: observation → question → hypothesis → experiment → analysis → conclusion.','A hypothesis is a testable explanation; a theory is a well-tested explanation; a law describes a pattern.','Science, technology, engineering and mathematics (STEM) work together.'])]},
+ {t:'Exam Guide',i:'fa-lightbulb',items:[N('How to score full marks in Physics','Numerical and theory tips.',['Write: Given → Formula → Substitution → Answer with unit.','Convert to SI units before substituting.','Draw neat labelled diagrams and vector arrows.','Learn definitions word by word; they carry easy marks.','Revise numericals of Ch 2, 3 and 5 – they come most often.'])]}]},
+{id:'chemistry',g:'stem',name:'Chemistry',teacher:'Sir Yasir Rasool',phone:'+923136178600',col:['#9333ea','#4f46e5'],icon:'fa-flask',pdf:CHEMISTRY_PDF,tabs:[
+ {t:'Chapter Notes',i:'fa-book',items:[
+  N('Ch 1: Fundamental Concepts','Mole, atomic mass and formulas.',['Mole = 6.02 × 10²³ particles (Avogadro’s number).','Moles = mass (g) / molar mass (g/mol).','Particles = moles × 6.02 × 10²³.','Empirical formula = simplest whole-number ratio of atoms; molecular formula = n × empirical formula.']),
+  N('Ch 2: Atomic Structure','Subatomic particles and electronic configuration.',['Proton +1 (nucleus), neutron 0 (nucleus), electron −1 (shells).','Atomic number = protons; mass number = protons + neutrons.','Isotopes: same atomic number, different mass number (e.g. ¹²C, ¹⁴C).','Shell capacity: 2, 8, 8, 2… (K, L, M, N). Example: Na = 2,8,1.','Rutherford: dense positive nucleus; Bohr: electrons move in fixed energy levels.']),
+  N('Ch 3: Periodic Table & Periodicity','Groups, periods and trends.',['18 groups (vertical) and 7 periods (horizontal).','Across a period: atomic size decreases, ionization energy and electronegativity increase.','Down a group: atomic size increases, ionization energy decreases.','Group 1 = alkali metals, Group 17 = halogens, Group 18 = noble gases.']),
+  N('Ch 4: Structure of Molecules','Chemical bonding.',['Octet rule: atoms gain, lose or share electrons to get 8 in the outer shell (2 for H).','Ionic bond: transfer of electrons (NaCl). Covalent bond: sharing (H₂, O₂ double, N₂ triple).','Ionic compounds: high melting point, conduct when molten or dissolved.','Hydrogen bond: attraction between H and F, O or N of another molecule (explains water’s high boiling point).']),
+  N('Ch 5: Physical States of Matter','Gas laws and liquids.',['Boyle’s law: P₁V₁ = P₂V₂ (constant T).','Charles’s law: V₁/T₁ = V₂/T₂ (constant P, T in kelvin).','At STP, 1 mole of gas = 22.4 dm³.','Boiling occurs when vapour pressure equals atmospheric pressure.']),
+  N('Ch 6: Solutions','Concentration and solubility.',['Solution = solute + solvent. Saturated solution cannot dissolve more solute.','Molarity M = moles of solute / volume of solution (dm³).','Dilution: M₁V₁ = M₂V₂.','% (m/m) = (mass of solute / mass of solution) × 100.']),
+  N('Ch 7: Electrochemistry','Redox, electrolysis and corrosion.',['Oxidation = loss of electrons; reduction = gain of electrons (OIL RIG).','Oxidation happens at the anode; reduction at the cathode.','Electroplating: the object is the cathode, the plating metal is the anode.','Rusting needs both oxygen and water; prevent by painting, galvanizing or greasing.']),
+  N('Ch 8: Chemical Reactivity','Reactivity series of metals.',['Order: K > Na > Ca > Mg > Al > Zn > Fe > Pb > (H) > Cu > Ag > Au.','A more reactive metal displaces a less reactive one from its salt.','Metals above hydrogen react with dilute acids to release H₂.','Highly reactive metals are extracted by electrolysis; less reactive by reduction with carbon.'])]},
+ {t:'Exam Guide',i:'fa-lightbulb',items:[N('Chemistry exam tips','Score safely.',['Balance every equation and write states if asked.','Learn the valencies of common ions.','Convert °C to K in every gas-law numerical.','Draw dot-and-cross diagrams neatly.'])]}]},
+{id:'math',g:'stem',name:'Mathematics',teacher:'Sir Akhtar',phone:'+923006714886',col:['#e11d48','#db2777'],icon:'fa-square-root-variable',pdf:MATH_PDF,tabs:[
+ {t:'Complete Guide (PDF)',i:'fa-file-pdf',items:[
+  N('9th Math Complete Solved Notes (Units 1–13)','Complete solved exercises and review exercises (guide style).',['Open Notes button se poori Math solved guide PDF khulegi.','Is PDF me tamam units ke exercises/review exercises solved hain.','PDF file isi folder me honi chahiye: 9th_Math_Solved_Notes_Complete.pdf'])
+ ]},
+ {t:'Chapters 1–7',i:'fa-superscript',items:[
+  N('Ch 1: Real Numbers','Types of numbers, exponents and radicals.',['ℕ ⊂ 𝕎 ⊂ ℤ ⊂ ℚ ⊂ ℝ; irrational numbers (√2, π) cannot be written as p/q.','Rational numbers have terminating or recurring decimals.','Exponent laws: aᵐ·aⁿ = aᵐ⁺ⁿ | aᵐ/aⁿ = aᵐ⁻ⁿ | (aᵐ)ⁿ = aᵐⁿ | a⁰ = 1.','Radicals: ⁿ√a = a^(1/n); rationalize by multiplying with the conjugate.']),
+  N('Ch 2: Logarithms','Scientific notation and log laws.',['Scientific notation: a × 10ⁿ with 1 ≤ a < 10.','logₐ m = n ⇔ aⁿ = m.','log(mn) = log m + log n | log(m/n) = log m − log n | log mⁿ = n log m.','Common log has base 10; natural log has base e.']),
+  N('Ch 3: Sets & Functions','Set operations and functions.',['A ∪ B = all elements in A or B; A ∩ B = common elements; A′ = complement.','De Morgan’s laws: (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′.','A function gives exactly one output for each input; domain = inputs, range = outputs.']),
+  N('Ch 4: Factorization','Identities and theorems.',['a² − b² = (a − b)(a + b).','(a ± b)² = a² ± 2ab + b².','a³ ± b³ = (a ± b)(a² ∓ ab + b²).','Remainder theorem: remainder of p(x) ÷ (x − a) is p(a). Factor theorem: if p(a) = 0 then (x − a) is a factor.']),
+  N('Ch 5: Linear Equations & Inequalities','Solving and graphing.',['Solve ax + b = c by isolating x; check the answer by substitution.','|x| = a ⇒ x = ±a (a ≥ 0).','Multiplying or dividing an inequality by a negative number reverses the sign.']),
+  N('Ch 6: Trigonometry','Ratios and identities.',['sinθ = P/H, cosθ = B/H, tanθ = P/B.','sin²θ + cos²θ = 1 | 1 + tan²θ = sec²θ | 1 + cot²θ = cosec²θ.','sin30° = ½, sin45° = 1/√2, sin60° = √3/2; cos values are the reverse.']),
+  N('Ch 7: Coordinate Geometry','Distance, midpoint and slope.',['Distance d = √[(x₂ − x₁)² + (y₂ − y₁)²].','Midpoint = ((x₁ + x₂)/2, (y₁ + y₂)/2).','Slope m = (y₂ − y₁)/(x₂ − x₁); parallel lines have equal slopes; perpendicular lines have m₁m₂ = −1.'])]},
+ {t:'Chapters 8–13',i:'fa-compass-drafting',items:[
+  N('Ch 8: Logic','Statements and truth tables.',['A statement is either true or false. Negation: ~p.','Conjunction p ∧ q is true only when both are true; disjunction p ∨ q is false only when both are false.','Conditional p → q is false only when p is true and q is false.']),
+  N('Ch 9: Similar Figures','Similar triangles and ratios.',['Triangles are similar if corresponding angles are equal (AA) or sides are proportional.','Ratio of areas of similar figures = (ratio of sides)².','Parallel line to one side of a triangle divides the other two sides proportionally.']),
+  N('Ch 10: Graphs of Functions','Plotting linear and quadratic graphs.',['Linear: y = mx + c (straight line, m = slope, c = y-intercept).','Make a table of x and y values, plot the points and join them.','Quadratic y = ax² + bx + c gives a parabola.']),
+  N('Ch 11: Loci & Construction','Locus and geometric constructions.',['Locus = path of a point obeying a condition.','Points equidistant from two points lie on their perpendicular bisector.','Points equidistant from two lines lie on the angle bisector.','Keep construction arcs visible and write the steps.']),
+  N('Ch 12: Information Handling','Statistics basics.',['Mean = sum of values / number of values.','Median = middle value after ordering; mode = most frequent value.','Range = largest − smallest.','Use bar charts, pie charts and frequency tables to present data.']),
+  N('Ch 13: Probability','Chance and events.',['P(E) = favourable outcomes / total outcomes.','0 ≤ P(E) ≤ 1; P(not E) = 1 − P(E).','Sample space lists all possible outcomes (die: 1–6, coin: H, T).'])]},
+ {t:'Exam Guide',i:'fa-lightbulb',items:[N('Maths exam tips','Marks come from method.',['Show every step; method carries marks.','Check signs (+/−) at each line.','Learn all identities and theorems with proofs.','Practise one full past paper weekly.'])]}]},
+{id:'computer',g:'stem',name:'Computer Science',teacher:'Sir Babar Khalid',phone:'+923007059704',col:['#2563eb','#0891b2'],icon:'fa-laptop-code',pdf:COMPUTER_PDF,tabs:[
+ {t:'Complete Guide (PDF)',i:'fa-file-pdf',items:[
+  N('9th Computer Full Book – All Questions (Ch 1–12)','English medium: complete notes, short/MCQs, long questions and solved exercises for all 12 chapters.',['Open Notes button se poori Computer Science full book PDF khulegi.','Is PDF me Ch 1–12 ke notes, short questions, MCQs, long questions aur solved exercises shamil hain.','PDF file isi folder me honi chahiye: 9th_Computer_Complete_Notes.pdf'])
+ ]},
+ {t:'Chapter Notes',i:'fa-code',items:[
+  N('Ch 1: Problem Solving','Algorithms and flowcharts.',['Steps: understand the problem → plan → algorithm → implement → test.','Flowchart symbols: oval = start/stop, parallelogram = input/output, rectangle = process, diamond = decision.','A trace table follows variable values step by step.']),
+  N('Ch 2: Binary System','Number systems and logic.',['Decimal base 10, binary base 2, hexadecimal base 16 (0–9, A–F).','Convert decimal to binary by dividing by 2 and reading remainders upward.','8 bits = 1 byte; 1 KB = 1024 bytes.','AND gives 1 only if both inputs are 1; OR gives 1 if any input is 1; NOT flips the input.']),
+  N('Ch 3: Networks','Network basics.',['Topologies: bus, star, ring, mesh.','Client requests, server responds.','TCP/IP layers: Application, Transport, Network, Data Link, Physical.','IPv4 uses 32 bits; IPv6 uses 128 bits.']),
+  N('Ch 4: Data & Privacy','Security basics.',['Encryption turns plain text into cipher text; decryption reverses it.','Caesar cipher shifts each letter by a fixed number.','Use strong passwords and never share them; beware of phishing.','Cybercrime includes hacking, identity theft and online fraud.']),
+  N('Ch 5: Designing a Website (HTML)','Basic tags.',['Structure: <html>, <head>, <title>, <body>.','Headings <h1>–<h6>; paragraph <p>; link <a href="url">; image <img src="file">.','Table tags: <table>, <tr>, <th>, <td>.','Save the file with the .html extension and open it in a browser.'])]}]},
+{id:'english',g:'humanities',name:'English',teacher:'Sir Riaz Ahmad',phone:'+923006758331',col:['#f59e0b','#ea580c'],icon:'fa-book',pdf:ENGLISH_PDF,tabs:[
+ {t:'Complete Guide (PDF)',i:'fa-file-pdf',items:[
+  N('9th English Complete Notes (Full Book)','Unit-wise notes, translations, letters, applications, idioms, comprehension and grammar.',['Open Notes button se poori English guide PDF khulegi.','Unit 1–12 notes, translations, writing problems aur grammar solved hain.','PDF file isi folder me honi chahiye: 9th_English_Complete_Notes.pdf'])
+ ]},
+ {t:'Writing Guide',i:'fa-envelope-open-text',items:[
+  N('Informal Letter Format','Letters to family and friends.',['Top right: address and date.','Salutation: Dear Father / Dear Ali.','Body: 2–3 short paragraphs (greeting, main matter, closing wishes).','Close: Yours affectionately, / Your sincere friend, + name.']),
+  N('Application Format','Formal request to the Principal.',['To: The Principal, school name, city.','Subject: one line stating the request.','Respected Sir, + body in 2 paragraphs.','Close: Yours obediently, name, class, date.']),
+  N('Story & Dialogue Writing','Tips for board questions.',['Story: beginning, problem, climax, ending and a clear moral.','Use past tense and finish with “Moral: …”.','Dialogue: speaker names, short lines, polite closing.']),
+  N('Summary & Paraphrase','Poem questions.',['Summary: write the poet’s name, theme and message in your own words.','Paraphrase: restate each line in simple words; do not copy.'])]},
+ {t:'Grammar',i:'fa-spell-check',items:[
+  N('12 Tenses (Forms)','Structure of tenses.',['Present Indefinite: V1 / V1+s. Present Continuous: is/am/are + V1+ing. Present Perfect: has/have + V3.','Past Indefinite: V2. Past Continuous: was/were + V1+ing. Past Perfect: had + V3.','Future Indefinite: will + V1. Future Continuous: will be + V1+ing. Future Perfect: will have + V3.','Perfect Continuous: has/have/had been + V1+ing.']),
+  N('Active & Passive Voice','Change of voice.',['Make the object the new subject; use the matching form of “to be” + V3; add “by + agent”.','Present Indefinite: He writes a letter → A letter is written by him.','Past Indefinite: She ate an apple → An apple was eaten by her.','Future Indefinite: They will win → The match will be won by them.']),
+  N('Translation (Urdu to English)','Quick method.',['Find the subject, verb and tense first.','Use the matching tense form from the chart above.','Match singular/plural subjects with the verb (he writes, they write).'])]}]},
+{id:'urdu',g:'humanities',name:'Urdu (اردو)',teacher:'Sir Ghulam Mujtaba',phone:'+923216707448',col:['#0891b2','#0369a1'],icon:'fa-pen-nib',pdf:URDU_PDF,tabs:[
+ {t:'Complete Guide (PDF)',i:'fa-file-pdf',items:[
+  N('9th Urdu Complete Notes (Full Book)','20 chapters ke complete notes (new syllabus).',['Open Notes button se poori Urdu guide PDF khulegi.','Is PDF me tamam 20 chapters ke notes shamil hain.','PDF file isi folder me honi chahiye: 9th_Urdu_Complete_Notes.pdf'])
+ ]},
+ {t:'خط، درخواست اور مکالمہ',i:'fa-feather-pointed',rtl:1,items:[
+  N('خط کا طریقہ','دوست یا گھر والوں کے نام خط۔',['اوپر دائیں طرف پتا اور تاریخ لکھیں۔','القاب و آداب: پیارے دوست / محترم والد صاحب۔','نفسِ مضمون: دو سے تین مختصر پیراگراف۔','اختتام: والسلام، آپ کا مخلص / آپ کا بیٹا، نام۔']),
+  N('درخواست کا طریقہ','ہیڈ ماسٹر کے نام درخواست۔',['بخدمت جناب ہیڈ ماسٹر صاحب، اسکول کا نام۔','موضوع: ایک سطر میں مدعا۔','جناب عالی! کے بعد وجہ اور درخواست۔','آخر میں: آپ کا مطیع شاگرد، نام، جماعت، تاریخ۔']),
+  N('مکالمہ اور کہانی','لکھنے کے اصول۔',['مکالمے میں بولنے والوں کے نام لکھ کر مختصر جملے لکھیں۔','کہانی: آغاز، مسئلہ، عروج، انجام اور آخر میں سبق۔'])]},
+ {t:'نثر، نظم اور غزل',i:'fa-book-open',rtl:1,items:[
+  N('خلاصہ اور تشریح','لکھنے کا طریقہ۔',['خلاصہ: مصنف کا نام، سبق کا مرکزی خیال اور پیغام اپنے الفاظ میں لکھیں۔','تشریح: اقتباس کا سیاق و سباق، مفہوم، پھر مرکزی خیال لکھیں۔','تشریح کے آخر میں شاعر یا مصنف کا حوالہ دیں۔']),
+  N('شاعری کی اصطلاحات','ضروری تعریفیں۔',['حمد: اللہ تعالیٰ کی تعریف میں شاعری۔','نعت: نبی کریم ﷺ کی شان میں اشعار۔','غزل: ہر شعر الگ مفہوم رکھتا ہے؛ پہلا شعر مطلع اور آخری مقطع کہلاتا ہے۔','نظم: ایک موضوع پر مسلسل اشعار۔'])]}]},
+{id:'islamiyat',g:'humanities',name:'Islamiat (اسلامیات)',teacher:'Sir Waseem',phone:'+923347325070',col:['#0d9488','#047857'],icon:'fa-mosque',pdf:ISLAMIYAT_PDF,tabs:[
+ {t:'Complete Guide (PDF)',i:'fa-file-pdf',items:[
+  N('9th Islamiat Complete Notes (Full Book)','Chapter 1–7 notes, نئے ابواب اور حدیث کے نوٹس۔',['Open Notes button se poori Islamiat guide PDF khulegi.','Is PDF me chapters, اہم واقعات اور حدیث کے نوٹس shamil hain.','PDF file isi folder me honi chahiye: 9th_Islamiat_Complete_Notes.pdf'])
+ ]},
+ {t:'ایمانیات اور عبادات',i:'fa-book-open',rtl:1,items:[
+  N('ایمانیات','بنیادی عقائد۔',['توحید: اللہ ایک ہے، اس کا کوئی شریک نہیں۔','رسالت: حضرت محمد ﷺ اللہ کے آخری نبی ہیں۔','فرشتوں، آسمانی کتابوں، آخرت اور تقدیر پر ایمان۔','قرآن مجید 114 سورتوں اور 30 پاروں پر مشتمل ہے۔']),
+  N('ارکانِ اسلام','اسلام کے پانچ ستون۔',['کلمہ شہادت۔','نماز: روزانہ پانچ وقت (فجر 2، ظہر 4، عصر 4، مغرب 3، عشاء 4 فرض رکعات)۔','روزہ: رمضان المبارک کے مہینے میں۔','زکوٰۃ: صاحبِ نصاب پر مال کا ڈھائی فیصد۔','حج: استطاعت ہو تو عمر میں ایک بار۔'])]},
+ {t:'سیرتِ نبوی ﷺ',i:'fa-mosque',rtl:1,items:[
+  N('اہم واقعات','سیرت کی ترتیب۔',['ولادت: عام الفیل میں مکہ مکرمہ میں۔','پہلی وحی: غارِ حرا میں، سورۃ العلق کی ابتدائی آیات۔','ہجرت: مکہ سے مدینہ، 622 عیسوی (1 ہجری)۔','فتح مکہ: 8 ہجری، عام معافی کا اعلان۔','حجۃ الوداع: 10 ہجری، آخری خطبہ۔']),
+  N('اخلاقِ حسنہ','عملی زندگی کے لیے سبق۔',['سچائی اور امانت داری۔','عفو و درگزر اور رحم دلی۔','پڑوسیوں اور رشتہ داروں کے حقوق۔','علم حاصل کرنا ہر مسلمان کے لیے ضروری ہے۔'])]}]}
+];
+const GROUPS=[['all','All Subjects'],['fav','★ Favorites'],['stem','Science, Math & Computer'],['humanities','English, Urdu & Islamiat']];
+let group='all',cur=null,tab=0;
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let favs=store.get('favs',[]),done=store.get('done',{});
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const wa=p=>'https://wa.me/'+p.replace(/\D/g,'');
+function toast(m){const t=$('toast');t.textContent=m;t.classList.add('show');clearTimeout(toast.h);toast.h=setTimeout(()=>t.classList.remove('show'),2400)}
+function drawFilters(){
+ $('filters').innerHTML=GROUPS.map(([k,l])=>`<button class="fb ${k===group?'on':''}" data-g="${k}">${l}</button>`).join('');
+ document.querySelectorAll('.fb').forEach(b=>b.onclick=()=>{group=b.dataset.g;drawFilters();filter()});
+}
+function filter(){
+ const q=$('q').value.toLowerCase().trim();
+ $('x').style.display=q?'block':'none';
+ render(SUBJECTS.filter(s=>(group==='all'||(group==='fav'?favs.includes(s.id):s.g===group))&&(s.name+' '+s.teacher+' '+s.phone).toLowerCase().includes(q)));
+}
+function render(list){
+ const g=$('grid');
+ $('count').textContent=`Showing ${list.length} subject${list.length!==1?'s':''}`;
+ if(!list.length){g.innerHTML='<div class="empty"><i class="fa-solid fa-folder-open"></i><h3>No matching teacher or subject</h3><p>Try another name or choose All Subjects.</p></div>';return}
+ g.innerHTML='';
+ list.forEach((s,n)=>{
+  const c=document.createElement('div');
+  c.className='card';c.style.animationDelay=n*60+'ms';c.tabIndex=0;
+  c.innerHTML=`<div class="top" style="background:linear-gradient(90deg,${s.col[0]},${s.col[1]})"></div>
+  <button class="fav ${favs.includes(s.id)?'on':''}" aria-label="Favorite"><i class="fa-${favs.includes(s.id)?'solid':'regular'} fa-heart"></i></button><div class="in"><div class="ic" style="background:linear-gradient(135deg,${s.col[0]},${s.col[1]})"><i class="fa-solid ${s.icon}"></i></div>
+  <h3>${esc(s.name)}</h3><span class="t"><i class="fa-solid fa-chalkboard-user"></i>${esc(s.teacher)}</span>${progBar(s)}</div>
+  <div class="acts"><button class="open"><i class="fa-solid fa-book-open"></i> Open Notes</button>
+  <a class="wa" href="${wa(s.phone)}" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp ${esc(s.teacher)}"><i class="fa-brands fa-whatsapp"></i></a></div>`;
+  const w=c.querySelector('.wa');if(!s.phone)w.remove();else w.onclick=e=>e.stopPropagation();
+  c.querySelector('.fav').onclick=e=>{e.stopPropagation();toggleFav(s.id)};
+  c.querySelector('.open').onclick=e=>{e.stopPropagation(); if(s.pdf) window.open(s.pdf,'_blank','noopener'); else openModal(s.id)};
+  c.onclick=()=>openModal(s.id);
+  c.onkeydown=e=>{if(e.key==='Enter')openModal(s.id)};
+  c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`rotateX(${-y*10}deg) rotateY(${x*10}deg) translateY(-6px)`;c.style.setProperty('--mx',(x+.5)*100+'%');c.style.setProperty('--my',(y+.5)*100+'%')};
+  c.onmouseleave=()=>c.style.transform='';
+  g.appendChild(c);
+ });
+}
+function openModal(id){
+ cur=SUBJECTS.find(s=>s.id===id);if(!cur)return;tab=0;
+ $('mh').style.background=`linear-gradient(120deg,${cur.col[0]},${cur.col[1]})`;
+ $('mt').textContent=cur.name;
+ $('mp').textContent=cur.teacher+(cur.phone?' • '+cur.phone:'');
+ $('mw').href=wa(cur.phone);$('mw').style.display=cur.phone?'':'none';
+ $('mpdf').href=cur.pdf||'#';$('mpdf').style.display=cur.pdf?'':'none';
+ $('nq').value='';drawTabs();drawBody();drawProg();
+ try{history.replaceState(null,'','#'+id)}catch(e){}
+ $('modal').classList.add('show');document.body.style.overflow='hidden';$('mc').focus();
+}
+function drawTabs(){
+ $('tabs').innerHTML=cur.tabs.map((t,i)=>`<button class="tab ${i===tab?'on':''} ${t.rtl?'urdu':''}" data-i="${i}" style="line-height:1.6"><i class="fa-solid ${t.i}"></i>${esc(t.t)}</button>`).join('');
+ document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{tab=+b.dataset.i;drawTabs();drawBody()});
+}
+function drawBody(){
+ const u=cur.tabs[tab].rtl?'urdu':'';
+ $('body').innerHTML=cur.tabs[tab].items.map((it,i)=>`<div class="it ${done[cur.id+':'+tab+':'+i]?'done':''}">
+  <div class="ih"><h4 class="${u}">${esc(it.h)}</h4>
+  ${(it.pdf||cur.pdf)?`<a class="pdf" href="${esc(it.pdf||cur.pdf)}" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-file-pdf"></i> ${esc(it.lb||'Open PDF')}</a>`:`<button class="pdf off" data-soon><i class="fa-solid fa-clock"></i> PDF Coming Soon</button>`}<button class="dn" data-d="${i}">${done[cur.id+':'+tab+':'+i]?'<i class="fa-solid fa-check"></i> Done':'Mark done'}</button></div>
+  <p class="d ${u}">${esc(it.d)}</p>
+  <div class="k ${u}"><b style="${u?'text-align:right':''}"><i class="fa-solid fa-star"></i> Key Notes</b><ul style="padding-inline-start:20px;display:grid;gap:4px">${it.n.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+  <button class="cp" data-c="${i}" aria-label="Copy"><i class="fa-regular fa-copy"></i></button></div></div>`).join('');
+ document.querySelectorAll('[data-soon]').forEach(b=>b.onclick=()=>toast('This PDF will be uploaded soon.'));
+ document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{const k=cur.id+':'+tab+':'+b.dataset.d;done[k]?delete done[k]:done[k]=1;store.set('done',done);drawBody();drawProg()});
+ document.querySelectorAll('.cp').forEach(b=>b.onclick=()=>{
+  const txt=cur.tabs[tab].items[+b.dataset.c].n.join('\n');
+  (navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(()=>toast('Copied!')).catch(()=>{const a=document.createElement('textarea');a.value=txt;document.body.appendChild(a);a.select();try{document.execCommand('copy');toast('Copied!')}catch(e){toast('Copy not supported')}a.remove()});
+ });
+}
+function closeModal(){$('modal').classList.remove('show');document.body.style.overflow='';try{history.replaceState(null,'',location.pathname)}catch(e){}filter()}
+$('mc').onclick=closeModal;
+$('modal').onclick=e=>{if(e.target.id==='modal')closeModal()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal();if(e.key==='/'&&document.activeElement!==$('q')){e.preventDefault();$('q').focus()}});
+$('q').oninput=filter;
+$('x').onclick=()=>{$('q').value='';filter();$('q').focus()};
+function prog(s){let d=0,t=0;s.tabs.forEach((tb,a)=>tb.items.forEach((_,i)=>{t++;if(done[s.id+':'+a+':'+i])d++}));return[d,t]}
+function progBar(s){const[d,t]=prog(s);return `<div class="pb" title="${d}/${t} done"><i style="width:${d/t*100}%"></i></div>`}
+function drawProg(){const[d,t]=prog(cur);$('mprog').innerHTML=`Your progress: ${d} / ${t} completed<div class="pb"><i style="width:${d/t*100}%"></i></div>`}
+function toggleFav(id){const had=favs.includes(id);favs=had?favs.filter(x=>x!==id):[...favs,id];store.set('favs',favs);toast(had?'Removed from favorites':'Added to favorites ♥');filter()}
+$('ms').onclick=async()=>{const u=location.href;try{if(navigator.share){await navigator.share({title:cur.name+' - Comprehensive School',url:u});return}await navigator.clipboard.writeText(u);toast('Link copied!')}catch(e){toast('Link: '+u)}};
+function stats(){const T=SUBJECTS.reduce((a,s)=>a+s.tabs.reduce((b,t)=>b+t.items.length,0),0);$('stats').innerHTML=[[SUBJECTS.length,'Subjects'],[SUBJECTS.filter(x=>x.phone).length,'Teachers']].map(([n,l])=>`<div class="st"><b data-n="${n}">0</b><small>${l}</small></div>`).join('');document.querySelectorAll('[data-n]').forEach(b=>{const n=+b.dataset.n;let v=0;const h=setInterval(()=>{b.textContent=++v;if(v>=n)clearInterval(h)},70)})}
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches){const cube=$('cube');let ry=0,tx=0,ty=0;document.querySelector('.hero').addEventListener('mousemove',e=>{tx=(e.clientX/innerWidth-.5)*120;ty=(e.clientY/innerHeight-.5)*-80});(function spin(){ry+=.5;cube.style.transform=`rotateX(${-20+ty}deg) rotateY(${ry+tx}deg)`;requestAnimationFrame(spin)})()}
+function nq(){const q=$('nq').value.toLowerCase().trim();document.querySelectorAll('#body .it').forEach(e=>e.style.display=e.textContent.toLowerCase().includes(q)?'':'none')}
+{const o=drawBody;drawBody=function(){o();nq()}}
+$('nq').oninput=nq;
+let zm=1;const setZ=d=>{zm=Math.min(1.5,Math.max(.85,zm+d));$('body').style.setProperty('--z',zm)};
+$('fm').onclick=()=>setZ(-.1);$('fp').onclick=()=>setZ(.1);
+let oldTitle=document.title;
+$('mpn').onclick=()=>{const u=t=>t.rtl?'urdu':'';$('body').innerHTML=cur.tabs.map(t=>`<h3 class="${u(t)}" style="margin:14px 0 6px;font-size:18px">${esc(t.t)}</h3>`+t.items.map(it=>`<div class="it"><h4 class="${u(t)}" style="font-size:15px">${esc(it.h)}</h4><p class="d ${u(t)}">${esc(it.d)}</p><ul class="${u(t)}" style="padding-inline-start:20px;line-height:1.8">${it.n.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')).join('');oldTitle=document.title;document.title=cur.name+' Notes - Comprehensive School';toast('Choose "Save as PDF" in the print window');setTimeout(()=>window.print(),400)};
+addEventListener('afterprint',()=>{document.title=oldTitle;if(cur&&$('modal').classList.contains('show'))drawBody()});
+addEventListener('scroll',()=>{const h=document.documentElement;$('sp').style.width=(scrollY/Math.max(1,h.scrollHeight-innerHeight)*100)+'%'},{passive:true});
+(function(){let mode=0,left=3600,h=null;const M=[['FOCUS',3600],['BREAK',600]];const show=()=>{$('pt').textContent=String(left/60|0).padStart(2,'0')+':'+String(left%60).padStart(2,'0');$('pl').textContent=M[mode][0];$('pmode').textContent=mode?'Focus':'Break'};const stop=()=>{clearInterval(h);h=null;$('pgo').textContent='Start'};const beep=()=>{try{const c=new AudioContext(),o=c.createOscillator();o.connect(c.destination);o.frequency.value=880;o.start();o.stop(c.currentTime+.4)}catch(e){}};$('pb').onclick=()=>$('pp').classList.toggle('show');$('pgo').onclick=()=>{if(h){stop();return}$('pgo').textContent='Pause';h=setInterval(()=>{if(--left<=0){stop();beep();toast(mode?'Break over! Back to study 📚':'Focus done! Take a 10 min break ☕');mode=1-mode;left=M[mode][1]}show()},1000)};$('prs').onclick=()=>{stop();left=M[mode][1];show()};$('pmode').onclick=()=>{stop();mode=1-mode;left=M[mode][1];show()};show()})();
+function theme(t){document.documentElement.dataset.theme=t;$('theme').innerHTML=`<i class="fa-solid fa-${t==='dark'?'sun':'moon'}"></i>`;try{localStorage.setItem('theme',t)}catch(e){}}
+let saved;try{saved=localStorage.getItem('theme')}catch(e){}
+theme(saved||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+$('theme').onclick=()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark');
+addEventListener('scroll',()=>$('up').style.display=scrollY>500?'block':'none');
+$('up').onclick=()=>scrollTo({top:0,behavior:'smooth'});
+drawFilters();filter();stats();if(location.hash)openModal(location.hash.slice(1));
+</script>
+</body>
+</html>
